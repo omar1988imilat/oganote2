@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE MASTER SURGICAL REVISION (All Sources + New Rectal Algo)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-main: 'Roboto', sans-serif;
+            --bg-color: #f5f7fa;
+            --text-color: #263238;
+            
+            /* Section Colors */
+            --blue: #0277BD; --blue-bg: #E1F5FE;
+            --green: #2E7D32; --green-bg: #E8F5E9;
+            --yellow: #F9A825; --yellow-bg: #FFFDE7;
+            --red: #C62828; --red-bg: #FFEBEE;
+            --purple: #6A1B9A; --purple-bg: #F3E5F5;
+            --grey: #455A64; --grey-bg: #ECEFF1;
+            --pink: #D81B60; --pink-bg: #FCE4EC; /* NEW PINK THEME */
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-bottom: 5px solid #37474F;
+        }
+
+        h1 {
+            margin: 0;
+            color: #37474F;
+            font-size: 2.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            color: #546E7A;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        /* SECTION CONTAINERS */
+        .section-container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+            overflow: hidden;
+            border: 1px solid #cfd8dc;
+        }
+
+        .section-header {
+            padding: 20px 30px;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Header Colors */
+        .h-blue { background: var(--blue); }
+        .h-green { background: var(--green); }
+        .h-yellow { background: var(--yellow); color: #333; }
+        .h-red { background: var(--red); }
+        .h-purple { background: var(--purple); }
+        .h-grey { background: var(--grey); }
+        .h-pink { background: var(--pink); }
+
+        .content {
+            padding: 30px;
+        }
+
+        /* TYPOGRAPHY */
+        h2 {
+            font-size: 1.3rem;
+            color: #37474F;
+            border-bottom: 3px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+        h2:first-child { margin-top: 0; }
+
+        h3 {
+            font-size: 1.1rem;
+            color: #546E7A;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        /* LISTS */
+        ul.detail-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        ul.detail-list li {
+            padding: 8px 15px;
+            border-left: 3px solid #ddd;
+            margin-bottom: 8px;
+            background: #fafafa;
+        }
+        ul.detail-list li strong { color: #000; }
+
+        /* TABLES */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+            background: white;
+            border: 1px solid #e0e0e0;
+        }
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #e0e0e0;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f5f5f5;
+            font-weight: 800;
+            color: #37474F;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+        tr:nth-child(even) { background-color: #fcfcfc; }
+
+        /* SPECIAL BOXES */
+        .vignette-box {
+            background: #FFF3E0;
+            border-left: 6px solid #FF9800;
+            padding: 20px;
+            margin: 20px 0;
+            font-size: 1rem;
+        }
+        .vignette-title {
+            color: #EF6C00;
+            font-weight: 900;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .protocol-box {
+            background: #E3F2FD;
+            border: 2px solid #90CAF9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .pink-protocol-box {
+            background: #FCE4EC;
+            border: 2px solid #F06292;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .trap-box {
+            background: #FFEBEE;
+            border: 2px solid #FFCDD2;
+            color: #B71C1C;
+            padding: 15px;
+            text-align: center;
+            font-weight: 800;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-transform: uppercase;
+        }
+
+        .handwritten-tag {
+            display: inline-block;
+            background: #E91E63;
+            color: white;
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+        
+        /* Highlight specific for the clarity edits */
+        .clarity-fix {
+            background-color: #FFF9C4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        /* GRID FOR LARGER SCREENS */
+        @media (min-width: 900px) {
+            .grid-2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ultimate Master Surgical Revision 2026</h1>
+        <div class="subtitle">Complete Integration: Charts + Master Sheet + Handwritten Notes + New Rectal Algorithm</div>
+        <p style="margin-top:10px; color: #E91E63; font-weight:bold;">Includes [HANDWRITTEN] tags and New PINK Section</p>
+    </header>
+
+    <!-- BLUE SECTION -->
+    <div class="section-container">
+        <div class="section-header h-blue">💙 BLUE: ANATOMY & EMBRYOLOGY</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Detailed Vascular Anatomy</h2>
+                    <ul class="detail-list">
+                        <li><strong>Femoral Triangle (NAVEL):</strong> Nerve, Artery, Vein, Empty, Lymphatics. <br><em>Clinical:</em> Hernia is MEDIAL to the vein.</li>
+                        <li><strong>Axillary Artery (2nd Part) <span class="handwritten-tag">HANDWRITTEN</span>:</strong> Lies posterior to Pectoralis Minor. Gives off:
+                            <ul>
+                                <li>Thoracoacromial Artery</li>
+                                <li>Lateral Thoracic Artery</li>
+                            </ul>
+                        </li>
+                        <li><strong>External Iliac Artery Branches <span class="handwritten-tag">HANDWRITTEN</span>:</strong>
+                            <ul>
+                                <li>Inferior Epigastric Artery</li>
+                                <li>Deep Circumflex Iliac Artery</li>
+                            </ul>
+                        </li>
+                        <li><strong>Popliteal Fossa (Superficial to Deep) <span class="handwritten-tag">HANDWRITTEN</span>:</strong>
+                            <ol>
+                                <li>Tibial Nerve (Most superficial/Lateral)</li>
+                                <li>Popliteal Vein (Intermediate)</li>
+                                <li>Popliteal Artery (Deepest/Closest to bone)</li>
+                            </ol>
+                        </li>
+                        <li><strong>Celiac-SMA Anastomosis:</strong> Pancreaticoduodenal arteries & <strong>Arc of Buhler</strong> (direct connection).</li>
+                        <li><strong>Hepatic Arteries:</strong>
+                            <ul>
+                                <li>Replaced Right: From SMA (posterior to portal vein).</li>
+                                <li>Replaced Left: From Left Gastric A (in gastrohepatic ligament).</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h2>2. Hernia Triangles (Laparoscopic TEP/TAPP)</h2>
+                    <div class="protocol-box">
+                        <h3>🔻 Triangle of DOOM</h3>
+                        <ul>
+                            <li><strong>Boundaries:</strong> Vas deferens (medial), Spermatic vessels (lateral), Peritoneal reflection (base).</li>
+                            <li><strong>Contents:</strong> External Iliac Artery & Vein, Deep circumflex iliac vein, Genital branch of genitofemoral N.</li>
+                            <li><strong>Risk:</strong> Major Bleeding.</li>
+                        </ul>
+                        <h3>🔻 Triangle of PAIN</h3>
+                        <ul>
+                            <li><strong>Boundaries:</strong> Spermatic vessels (medial), Iliopubic tract (superior).</li>
+                            <li><strong>Contents:</strong> Lateral Femoral Cutaneous N, Anterior Femoral Cutaneous N, Femoral branch of Genitofemoral N.</li>
+                            <li><strong>Risk:</strong> Chronic Pain / Neuralgia.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>3. Nerve Injuries (Specific Deficits)</h2>
+                    <table>
+                        <tr><th>Nerve</th><th>Deficit / Clinical Sign</th></tr>
+                        <tr><td><strong>Ilioinguinal</strong></td><td>Numbness: Groin, Upper Scrotum/Labia.</td></tr>
+                        <tr><td><strong>Iliohypogastric</strong></td><td>Numbness: Suprapubic region.</td></tr>
+                        <tr><td><strong>Genitofemoral</strong></td><td>Loss of sensation: <strong>Scrotum/Labia Majora</strong> <span class="handwritten-tag">HANDWRITTEN</span>. Loss of Cremasteric reflex.</td></tr>
+                        <tr><td><strong>Lat. Femoral Cutaneous</strong></td><td>Meralgia Paresthetica (Thigh numbness).</td></tr>
+                        <tr><td><strong>Long Thoracic</strong></td><td>Winged Scapula.</td></tr>
+                        <tr><td><strong>Thoracodorsal</strong></td><td>Weakness of Latissimus Dorsi (Adduction).</td></tr>
+                        <tr><td><strong>Intercostobrachial</strong></td><td>Numbness of medial arm.</td></tr>
+                        <tr><td><strong>Marginal Mandibular</strong></td><td>Lip weakness (Submandibular surgery).</td></tr>
+                    </table>
+
+                    <h2>4. Embryological Origins (Complete)</h2>
+                    <table>
+                        <tr><th>Structure</th><th>Origin</th></tr>
+                        <tr><td>Inferior Parathyroid</td><td>3rd Pharyngeal Pouch (with Thymus)</td></tr>
+                        <tr><td>Superior Parathyroid</td><td>4th Pharyngeal Pouch</td></tr>
+                        <tr><td>Adrenal Cortex</td><td>Mesoderm</td></tr>
+                        <tr><td>Adrenal Medulla</td><td>Neural Crest</td></tr>
+                        <tr><td>Thyroid (Follicular)</td><td>Endoderm (Pharyngeal floor)</td></tr>
+                        <tr><td>Thyroid (Parafollicular C-Cells)</td><td>Neural Crest</td></tr>
+                        <tr><td>Kidney</td><td>Metanephros</td></tr>
+                        <tr><td>Anal Canal (Upper 2/3)</td><td>Endoderm (Hindgut)</td></tr>
+                        <tr><td>Anal Canal (Lower 1/3)</td><td>Ectoderm (Proctodeum)</td></tr>
+                    </table>
+
+                    <h2>5. Greater Sciatic Foramen</h2>
+                    <p>Divided by <strong>Piriformis Muscle</strong>.</p>
+                    <ul class="detail-list">
+                        <li><strong>Above Piriformis:</strong> Superior Gluteal Nerve, Artery, Vein.</li>
+                        <li><strong>Below Piriformis:</strong> Sciatic Nerve, Inferior Gluteal NAV, Pudendal Nerve, Internal Pudendal Artery, Post. Femoral Cutaneous N.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW PINK SECTION: RECTAL INJURY -->
+    <div class="section-container">
+        <div class="section-header h-pink">🩷 PINK: RECTAL INJURY - COMPLETE MANAGEMENT ALGORITHM</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Anatomic Location (Critical First Step)</h2>
+                    <div class="pink-protocol-box">
+                        <p><strong>INTRAPERITONEAL</strong> (above peritoneal reflection)</p>
+                        <ul>
+                            <li>Primary Repair + Diverting Colostomy (Loop Sigmoid)</li>
+                            <li>24h IV antibiotics (Cef+Metro)</li>
+                        </ul>
+                        <hr>
+                        <p><strong>EXTRAPERITONEAL</strong> (below peritoneal reflection)</p>
+                        <ul>
+                            <li>→ Go to injury type below (Guidelines)</li>
+                        </ul>
+                    </div>
+
+                    <h2>2. Extraperitoneal Injury (EAST Guidelines)</h2>
+                    <table>
+                        <tr><th>Injury Type</th><th>Management</th></tr>
+                        <tr>
+                            <td>
+                                <strong>NON-DESTRUCTIVE</strong><br>
+                                Small (<50% circumference)<br>
+                                Clean margins
+                            </td>
+                            <td>
+                                <strong>Primary Repair</strong> (if accessible)<br>
+                                <strong>OR Proximal Diversion alone</strong><br>
+                                <strong>NO</strong> presacral drain<br>
+                                <strong>NO</strong> distal washout
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>DESTRUCTIVE</strong><br>
+                                Large (>50% circ)<br>
+                                Perforated / Fecal contamination
+                            </td>
+                            <td>
+                                <strong>Diverting Colostomy</strong> (Hartmann's preferred)<br>
+                                <strong>Presacral Drainage</strong><br>
+                                <strong>Distal Washout</strong>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div>
+                    <h2>3. Penetrating Rectal Injury</h2>
+                    <table>
+                        <tr><th>Mechanism</th><th>Management</th></tr>
+                        <tr><td><strong>Gunshot/Stab</strong> (High Energy)</td><td>Proximal Diversion + Washout ± Presacral Drain</td></tr>
+                        <tr><td><strong>Blunt</strong> (Low Energy)</td><td>Primary repair if accessible. Diversion if destructive.</td></tr>
+                        <tr><td><strong>Iatrogenic</strong> (Clean)</td><td>Primary repair ± Diversion.</td></tr>
+                    </table>
+
+                    <h2>4. Management Controversies (Exam Points)</h2>
+                    <ul class="detail-list">
+                        <li>✅ <strong>PROXIMAL DIVERSION:</strong> EAST conditionally RECOMMENDS for extraperitoneal.</li>
+                        <li>✅ <strong>PRESACRAL DRAIN:</strong> EAST conditionally RECOMMENDS AGAINST routine use.</li>
+                        <li>✅ <strong>DISTAL WASHOUT:</strong> EAST conditionally RECOMMENDS AGAINST routine use.</li>
+                        <li>✅ <strong>EXCEPTION:</strong> Military/battlefield injuries → ALL 3 components.</li>
+                    </ul>
+
+                    <h2>Viva Quick Recall</h2>
+                    <div class="vignette-box">
+                        <p><strong>Q:</strong> "Stable GSW rectal injury?"<br>
+                        <strong>A:</strong> "Non-destructive: Diversion alone."</p>
+                        <p><strong>Q:</strong> "Destructive extraperitoneal?"<br>
+                        <strong>A:</strong> "Hartmann's + Presacral drainage."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RED SECTION -->
+    <div class="section-container">
+        <div class="section-header h-red">🚨 RED: EMERGENCY SURGERY & TRAUMA</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Gallstone Ileus Management Ladder</h2>
+                    <div class="vignette-box">
+                        <span class="vignette-title">Classic Vignette:</span>
+                        75-year-old Female, Vomiting, Distension. X-ray shows <strong>Air in Biliary Tree</strong>.
+                    </div>
+                    <p><strong>Rigler's Triad:</strong> Pneumobilia + SBO + Ectopic Stone (>2.5cm).</p>
+                    <ol class="detail-list">
+                        <li><strong>Resuscitate:</strong> IV Fluids + NG Tube + Electrolytes.</li>
+                        <li><strong>CT Abdomen:</strong> Gold standard to find obstruction point.</li>
+                        <li><strong>Enterolithotomy:</strong> 90% of cases. Open bowel, remove stone.</li>
+                        <li><strong>One-Stage (5%):</strong> + Cholecystectomy (Only in very fit patients).</li>
+                        <li><strong>Two-Stage:</strong> Enterolithotomy first → Cholecystectomy later if recurrent.</li>
+                    </ol>
+                    <div class="trap-box">TRAP: Mortality is 25%. Always resuscitate first.</div>
+
+                    <h2>2. Burn Resuscitation (Parkland Formula)</h2>
+                    <ul class="detail-list">
+                        <li><strong>Formula:</strong> 4 mL x kg x %TBSA.</li>
+                        <li><strong>Fluid:</strong> Ringer's Lactate (Start from time of burn).</li>
+                        <li><strong>Timing:</strong> Give 50% in first 8 hours, 50% in next 16 hours.</li>
+                        <li><strong>Rule of Nines:</strong> Head 9%, Arm 9%, Leg 18%, Trunk 36%, Perineum 1%.</li>
+                        <li><strong>Urine Output Goal:</strong> 0.5 - 1 mL/kg/hr.</li>
+                        <li><strong>Complications:</strong>
+                            <ul>
+                                <li>Over-resus: Pulmonary Edema, Abdominal Compartment Syndrome.</li>
+                                <li>Under-resus: Burn shock, Acute Kidney Injury.</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h2>3. Penetrating Thoracic Trauma</h2>
+                    <ul class="detail-list">
+                        <li><strong>Success of Conservative Mgmt:</strong> 85-90%.</li>
+                        <li><strong>Indications for Thoracotomy <span class="handwritten-tag">HANDWRITTEN</span>:</strong>
+                            <ul>
+                                <li>Initial chest tube output > 1500 mL.</li>
+                                <li>Ongoing bleeding > 200 mL/hr for 4 hours.</li>
+                                <li>Massive air leak (Bronchopleural fistula).</li>
+                                <li>Cardiac Tamponade.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>4. Thyroid Hematoma Protocol</h2>
+                    <div class="vignette-box">
+                        <span class="vignette-title">Vignette:</span>
+                        Patient Day 1 Post-Thyroidectomy develops <strong>STRIDOR</strong>.
+                    </div>
+                    <div class="protocol-box">
+                        <strong>IMMEDIATE MANAGEMENT (<24h):</strong>
+                        <ol>
+                            <li><strong>OPEN THE WOUND:</strong> Remove all sutures/clips at bedside immediately.</li>
+                            <li><strong>Decompress:</strong> Evacuate the hematoma.</li>
+                            <li><strong>Airway:</strong> Intubate or Tracheostomy if edema persists.</li>
+                            <li><strong>Return to OR:</strong> For exploration and hemostasis.</li>
+                        </ol>
+                    </div>
+
+                    <h2>5. AAST Trauma Grading (Specifics)</h2>
+                    <ul class="detail-list">
+                        <li><strong>Liver:</strong>
+                            <ul>
+                                <li>Gr I-III: Stable → Observe/ICU.</li>
+                                <li>Gr IV-V: Unstable/Bleeding → Angioembolization or Packing.</li>
+                                <li>Gr VI: Avulsion → Hepatectomy.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Spleen:</strong>
+                            <ul>
+                                <li>Gr I-III: Stable → Observe.</li>
+                                <li>Gr IV: Devascularization >25% → Angio.</li>
+                                <li>Gr V: Shattered → Splenectomy.</li>
+                                <li><strong>Post-Splenectomy <span class="handwritten-tag">HANDWRITTEN</span>:</strong> Peripheral blood shows Howell-Jolly bodies, Target cells, Nucleated RBCs, Thrombocytosis.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Pancreas:</strong>
+                            <ul>
+                                <li>Gr I-II: Contusion/Laceration (No duct) → Drainage.</li>
+                                <li>Gr III: Distal Transection (Duct injury) → Distal Pancreatectomy.</li>
+                                <li>Gr IV-V: Proximal Transection → Whipple or Damage Control.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Duodenum:</strong>
+                            <ul>
+                                <li>Type I: Hematoma → Conservative.</li>
+                                <li>Type II: Laceration/Major Papilla → Surgical Repair (Roux-en-Y).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GREEN SECTION -->
+    <div class="section-container">
+        <div class="section-header h-green">💚 GREEN: HEPATOBILIARY & PHYSIOLOGY</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Cholecystitis Grading (Tokyo Guidelines 18)</h2>
+                    <ul class="detail-list">
+                        <li><strong>Grade I (Mild):</strong> No organ dysfunction. <em>Rx:</em> Lap Chole.</li>
+                        <li class="clarity-fix"><strong>Grade II (Moderate):</strong> Tokyo II: WBC >18k + Mass + >72h. <em>Rx:</em> Lap Chole or Antibiotics.</li>
+                        <li><strong>Grade III (Severe):</strong> Organ Dysfunction (Hypotension, Renal, Neuro). <em>Rx:</em> <strong>Percutaneous Cholecystostomy</strong> (Drainage) first.</li>
+                    </ul>
+
+                    <h2>2. Bile Duct Injury Classifications</h2>
+                    <ul class="detail-list">
+                        <li><strong>Strasberg A:</strong> Cystic duct leak (Small).</li>
+                        <li><strong>Strasberg B/C:</strong> Injury to aberrant Right Hepatic Duct.</li>
+                        <li><strong>Strasberg E (1-5):</strong> Major duct transection (Matches Bismuth I-V).</li>
+                        <li><strong>Bismuth I:</strong> CHD stricture >2cm from confluence.</li>
+                        <li><strong>Bismuth II:</strong> CHD stricture <2cm from confluence.</li>
+                        <li><strong>Bismuth III:</strong> Hilar confluence intact (Left or Right duct).</li>
+                        <li><strong>Bismuth IV:</strong> Hilar confluence separated.</li>
+                    </ul>
+
+                    <h2>3. Physiology (Exam Specifics)</h2>
+                    <ul class="detail-list">
+                        <li><strong>Bile Acids <span class="handwritten-tag">HANDWRITTEN</span>:</strong>
+                            <ul>
+                                <li>Primary: Cholic & Chenodeoxycholic.</li>
+                                <li>Secondary (Colon bacteria): <strong>Deoxycholic</strong> & <strong>Lithocholic</strong>.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Catecholamine Synthesis <span class="handwritten-tag">HANDWRITTEN</span>:</strong>
+                            <ul>
+                                <li>Pathway: Tyrosine → L-Dopa → Dopamine → Norepinephrine → Epinephrine.</li>
+                                <li>Rate-Limiting Step: <strong>Tyrosine Hydroxylase</strong>.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Post-Cholecystectomy Physiology:</strong> Continuous dilute bile flow → Diarrhea.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>4. Pancreatitis Management</h2>
+                    <ul class="detail-list">
+                        <li class="clarity-fix"><strong>Ranson's 5 (Admission):</strong> Age >55, WBC >16k, Glucose >200, LDH >350, AST >250.</li>
+                        <li><strong>Glasgow Score:</strong> PANCREAS mnemonic. ≥3 = Severe.</li>
+                        <li><strong>Indication for Surgery:</strong> Infected Necrosis, Abscess, Persistent Pseudocyst (>6cm/>6wks).</li>
+                        <li><strong>Chronic Pancreatitis Signs:</strong> Epigastric pain radiating to back, Steatorrhea, Diabetes, Calcifications.</li>
+                    </ul>
+
+                    <h2>5. Ultrasound Features</h2>
+                    <ul>
+                        <li><strong>Acute Cholecystitis:</strong> Wall >3mm, Pericholecystic fluid, Stones, Sonographic Murphy's.</li>
+                        <li><strong>Acute Appendicitis:</strong> Non-compressible, Diameter >6mm, Target Sign.</li>
+                    </ul>
+
+                    <h2>6. Vascular Emergencies</h2>
+                    <div class="protocol-box">
+                        <h3>Aortic Dissection</h3>
+                        <ul>
+                            <li><strong>Stanford A (Ascending):</strong> EMERGENCY SURGERY.</li>
+                            <li><strong>Stanford B (Descending):</strong> Beta-Blockers (Medical Mgmt).</li>
+                        </ul>
+                    </div>
+                    <p><strong>Acute Limb Ischemia (6 P's):</strong> Pain, Pallor, Pulseless, Paresthesia, Paralysis, Poikilothermia.<br>
+                    <em>Rx:</em> Heparin Bolus 5000-10000u.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- YELLOW SECTION -->
+    <div class="section-container">
+        <div class="section-header h-yellow">💛 YELLOW: GI, COLORECTAL & ONCOLOGY</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Melanoma Staging & Margins (Detailed)</h2>
+                    <div class="vignette-box">
+                        <span class="vignette-title">Exam Pearl:</span>
+                        "T3 Melanoma thickness is <strong>2.01 mm to 4.0 mm</strong>." <span class="handwritten-tag">HANDWRITTEN</span>
+                    </div>
+                    <table>
+                        <tr><th>Breslow Depth</th><th>Excision Margin</th><th>SLNB Indication</th></tr>
+                        <tr><td>In Situ</td><td>0.5 cm</td><td>No</td></tr>
+                        <tr><td>&lt; 0.8 mm</td><td>1 cm</td><td>No (unless ulcer/high risk)</td></tr>
+                        <tr><td>0.8 - 1.0 mm</td><td>1 cm</td><td>Consider</td></tr>
+                        <tr><td>1.0 - 2.0 mm</td><td>1 - 2 cm</td><td><strong>Recommended</strong></td></tr>
+                        <tr><td>&gt; 2.0 mm</td><td>2 cm</td><td><strong>Recommended</strong></td></tr>
+                    </table>
+                    <p><strong>Types:</strong> Superficial Spreading (70%), Nodular (Aggressive), Lentigo Maligna, Acral Lentiginous.</p>
+
+                    <h2>2. Colorectal Cancer (Dukes vs TNM)</h2>
+                    <table>
+                        <tr><th>Stage</th><th>Depth / Nodes</th><th>Mgmt</th></tr>
+                        <tr><td>Dukes A</td><td>Mucosa/Submucosa (T1/T2)</td><td>Surgery</td></tr>
+                        <tr><td>Dukes B1</td><td>Into Muscularis Propria (T2)</td><td>Surgery</td></tr>
+                        <tr><td>Dukes B2</td><td>Through Muscularis Propria (T3)</td><td>Surgery +/- Chemo</td></tr>
+                        <tr><td>Dukes C</td><td>Node Positive (N1/N2)</td><td>Surgery + FOLFOX</td></tr>
+                        <tr><td>Dukes D</td><td>Metastasis (M1)</td><td>Palliative</td></tr>
+                    </table>
+
+                    <h2>3. Carcinoid Tumors</h2>
+                    <ul class="detail-list">
+                        <li><strong>Appendix Tip <1cm:</strong> Appendectomy.</li>
+                        <li><strong>Appendix Base OR >2cm <span class="handwritten-tag">HANDWRITTEN</span>:</strong> Right Hemicolectomy.</li>
+                        <li><strong>Syndrome:</strong> Flushing, Diarrhea, Bronchospasm, Right Heart Failure. (Origin: Neuroendocrine/Enterochromaffin cells).</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>4. Breast Cancer Management</h2>
+                    <ul class="detail-list">
+                        <li><strong>Berg's Levels (Axillary Nodes):</strong>
+                            <ul>
+                                <li>Level I: Lateral to Pectoralis Minor.</li>
+                                <li>Level II: Posterior to Pectoralis Minor.</li>
+                                <li>Level III: Medial to Pectoralis Minor.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Contraindications to BCS:</strong> Multicentric disease, Diffuse microcalcifications, Inflammatory cancer, Prior radiation, Large tumor:breast ratio.</li>
+                        <li><strong>Chemo Indications:</strong> Node positive, >1cm (some say >0.5cm), HER2+, TNBC.</li>
+                        <li><strong>Radiotherapy Indications:</strong> All BCS, Mastectomy if T3/T4 or >4 nodes.</li>
+                    </ul>
+
+                    <h2>5. Esophageal & Stomach</h2>
+                    <ul>
+                        <li><strong>Achalasia:</strong> Bird Beak appearance. High LES pressure (>35mmHg). Incomplete relaxation. Rx: Heller Myotomy.</li>
+                        <li><strong>Zenker's Diverticulum:</strong> Posterior herniation in <strong>Killian's Triangle</strong> (Thyropharyngeus/Cricopharyngeus).</li>
+                        <li><strong>Gastric Outlet Obstruction:</strong> Hypokalemic Hypochloremic Metabolic Alkalosis.</li>
+                        <li><strong>Whipple Triad (Insulinoma):</strong> Hypoglycemia sxs, Low glucose, Relief with glucose.</li>
+                    </ul>
+
+                    <h2>6. Parotid Gland</h2>
+                    <ul class="detail-list">
+                        <li><strong>Malignancy Signs <span class="handwritten-tag">HANDWRITTEN</span>:</strong> Facial Nerve Palsy, Fixed/Hard mass, Pain, Skin involvement.</li>
+                        <li><strong>Frey's Syndrome:</strong> Gustatory sweating. Treated with Botox.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PURPLE SECTION -->
+    <div class="section-container">
+        <div class="section-header h-purple">💜 PURPLE: SCORING & MISCELLANEOUS</div>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h2>1. Mnemonics (Complete)</h2>
+                    <ul class="detail-list">
+                        <li><strong>Femoral Triangle:</strong> NAVEL (Nerve, Artery, Vein, Empty, Lymph).</li>
+                        <li><strong>External Carotid Branches:</strong> "She Ask Please For No One" (Superior Thyroid, Ascending Pharyngeal, Lingual, Facial, Occipital, Posterior Auricular, Maxillary, Superficial Temporal).</li>
+                        <li><strong>Lethal Six (Chest):</strong> TOP-MCT (Tension Pn, Open Pn, Pericardial Tamp, Massive Hemo, Cardiac Contusion, Tracheobronchial).</li>
+                        <li><strong>Hernia Nerves:</strong> "I Love Gentle Fingers" (Ilioinguinal, Iliohypogastric, Genitofemoral, Femoral).</li>
+                    </ul>
+
+                    <h2>2. Volvulus Types</h2>
+                    <ul>
+                        <li><strong>Sigmoid:</strong> Coffee Bean Sign. Rx: Decompression tube.</li>
+                        <li><strong>Cecal:</strong> Kidney Bean Sign. Rx: Surgery (Resection).</li>
+                        <li><strong>Gastric:</strong> Borchardt's Triad (Pain, Retching, No NGT).</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>3. Short Bowel & Hirschsprung</h2>
+                    <ul>
+                        <li><strong>Short Bowel Drugs:</strong> Loperamide, PPI, Teduglutide.</li>
+                        <li><strong>Hirschsprung Surgeries:</strong> Swenson, Duhamel, Soave.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HANDWRITTEN EXAM BANK SECTION -->
+    <div class="section-container">
+        <div class="section-header h-grey">📝 HANDWRITTEN EXAM BANK (TARFEE'I NOTES)</div>
+        <div class="content">
+            <p><strong>These are specific questions/answers found in the handwritten papers:</strong></p>
+            <table>
+                <tr><th>Question / Topic</th><th>Answer / Detail</th></tr>
+                <tr><td>Structure separating Caudate lobe from Left lobe?</td><td>Ligamentum Venosum.</td></tr>
+                <tr><td>Peterson's Hernia location?</td><td>Internal hernia in mesenteric defect after Roux-en-Y.</td></tr>
+                <tr><td>Cephalic Phase of Acid Secretion?</td><td>Mediated by Vagus Nerve (Acetylcholine) → Parietal Cells.</td></tr>
+                <tr><td>Popliteal Bundle (Superficial to Deep)?</td><td>Tibial Nerve → Popliteal Vein → Popliteal Artery.</td></tr>
+                <tr><td>Accessory Nerve Injury Effect?</td><td>Shoulder droop (Trapezius) + Weak head turn (SCM).</td></tr>
+                <tr><td>Acute Cholangitis Mgmt Steps?</td><td>IV Fluids/Abx → Biliary Decompression (ERCP) → Cholecystectomy.</td></tr>
+                <tr><td>Perforated PUD Finding?</td><td>Free air under diaphragm (Pneumoperitoneum). Rx: Graham Patch.</td></tr>
+                <tr><td>Most common Breast Malignancy?</td><td>Invasive Ductal Carcinoma (IDC).</td></tr>
+                <tr><td>Sarcoma Metastasis Site?</td><td>Lungs (Hematogenous spread).</td></tr>
+                <tr><td>Mean vs Standard Deviation?</td><td>Mean = Average. SD = Spread of data around mean.</td></tr>
+                <tr><td>Hyperthyroidism Causes?</td><td>Graves (most common), Toxic Multinodular Goiter, Adenoma.</td></tr>
+                <tr><td>Perianal Fistula Options?</td><td>Seton (High), Fistulotomy (Low), LIFT (Trans-sphincteric).</td></tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

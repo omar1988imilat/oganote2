@@ -290,17 +290,11 @@ const Index = () => {
           </div>
 
           {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <Button size="lg" className="bg-medical-blue hover:bg-medical-blue/90" asChild>
                 <Link to="/notes" className="flex items-center">
                   Browse All Notes <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
-              </Button>
-              <Button variant="outline" size="lg" className="border-medical-blue text-medical-blue hover:bg-medical-blue/5" asChild>
-                <a href="/surgery2/index2.html" target="_blank" rel="noopener noreferrer" className="flex items-center">
-                  <Activity className="mr-2 h-5 w-5" />
-                  Surgery 2
-                </a>
               </Button>
               <Button variant="outline" size="lg" className="border-medical-blue text-medical-blue hover:bg-medical-blue/5" asChild>
                 <Link to="/search" className="flex items-center">
@@ -308,6 +302,37 @@ const Index = () => {
                   Search Content
                 </Link>
               </Button>
+            </div>
+
+            {/* Surgery Files Buttons */}
+            <div className="text-center mb-6">
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Access Surgery References</h3>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center flex-wrap">
+                <Button variant="outline" size="lg" className="border-medical-red text-medical-red hover:bg-medical-red/5" asChild>
+                  <a href="/surgery/index.html" target="_blank" rel="noopener noreferrer" className="flex items-center">
+                    <Scissors className="mr-2 h-5 w-5" />
+                    Surgery 1
+                  </a>
+                </Button>
+                <Button variant="outline" size="lg" className="border-medical-green text-medical-green hover:bg-medical-green/5" asChild>
+                  <a href="/surgery/index2.html" target="_blank" rel="noopener noreferrer" className="flex items-center">
+                    <Scissors className="mr-2 h-5 w-5" />
+                    Surgery 2
+                  </a>
+                </Button>
+                <Button variant="outline" size="lg" className="border-accent-gold text-accent-gold hover:bg-accent-gold/5" asChild>
+                  <a href="/surgery/index3.html" target="_blank" rel="noopener noreferrer" className="flex items-center">
+                    <Scissors className="mr-2 h-5 w-5" />
+                    Surgery 3
+                  </a>
+                </Button>
+                <Button variant="outline" size="lg" className="border-blue-500 text-blue-500 hover:bg-blue-500/5" asChild>
+                  <a href="/surgery/inde1.html" target="_blank" rel="noopener noreferrer" className="flex items-center">
+                    <Scissors className="mr-2 h-5 w-5" />
+                    Surgery 4
+                  </a>
+                </Button>
+              </div>
             </div>
         </div>
       </section>

@@ -563,22 +563,28 @@ const NotesComplete = () => {
           tags: ["endocrine", "parathyroid", "guidelines"]
         },
         {
-          title: "Thyroid Bethesda Classification",
-          description: "Cytology reporting system and management",
+          title: "**BETHESDA I-VI COMPLETE** 🩷",
+          description: "Full TBSRTC 2023 classification with ROM + management",
           content: `
-**Bethesda Categories:**
+## 🩷 THYROID BETHESDA I-VI (TBSRTC 2023)
 
-| Category | Risk | Management |
-|----------|------|------------|
-| III (AUS/FLUS) | 5-15% | Repeat FNA |
-| IV (Follicular) | 15-30% | Lobectomy |
-| V/VI (Malignant) | 60-99% | Thyroidectomy |
+| Bethesda | Category | **ROM** | **Management** | Cytology |
+|----------|----------|---------|----------------|----------|
+| **I** | Nondiagnostic | **1-10%** | **Repeat FNA** | Insufficient cells |
+| **II** | Benign | **0-3%** | **Observe** US 6-12mo | Hashimoto, colloid |
+| **III** | **AUS/FLUS** | **5-15%** | **Repeat FNA** ± Molecular | Scant atypia |
+| **IV** | **Follicular Neoplasm** | **15-30%** | **LOBECTOMY** | Microfollicular |
+| **V** | Suspicious | **60-75%** | **Thyroidectomy** | PTC nuclei |
+| **VI** | Malignant | **97-99%** | **Thyroidectomy + RAI** | PTC/MTC/Anaplastic |
 
-**Key Points:**
-• AUS/FLUS: Atypia of Undetermined Significance
-• Molecular testing may help refine risk
+**ALGORITHM:**
+I → REPEAT FNA | II → OBSERVE | III → REPEAT | **IV → LOBECTOMY**
+**V/VI → TOTAL THYROIDECTOMY**
+
+**MOLECULAR (III/IV):**
+Afirma Benign → Observe | Suspicious → Surgery
           `,
-          tags: ["endocrine", "thyroid", "pathology"]
+          tags: ["endocrine", "thyroid", "bethesda", "management", "pathology"]
         },
         {
           title: "Catecholamine Pathway",
